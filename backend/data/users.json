@@ -1,0 +1,47 @@
+[
+  {
+    "id": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "name": "Fuzzy Admin",
+    "email": "admin@gmail.com",
+    "phone": "",
+    "role": "admin",
+    "status": "active",
+    "reviewStatus": "approved",
+    "password": "admin123",
+    "salt": "9e2ca244a505c4a0ba12dc33af00e33f",
+    "passwordHash": "7edbb746a135be9cf732f42e47a375795a1965537ae9a53560930b4d2a3ac692f95353e00b56abc6cb6b53d259446a8be792879f0c950d9627beac5e06feb24a",
+    "lastLoginAt": "2026-07-01T04:28:22.331Z",
+    "createdAt": "2026-06-29T03:48:47.740Z",
+    "updatedAt": null
+  },
+  {
+    "id": "3da8a22b-53a1-451e-94d2-4e05ff6543e2",
+    "name": "user",
+    "email": "user@gmail.com",
+    "phone": "",
+    "role": "customer",
+    "status": "active",
+    "reviewStatus": "approved",
+    "password": "user123",
+    "salt": "faecc7ebab573bcde89588c17376b9d1",
+    "passwordHash": "b56803f49321981d8e8e681bab3923d79cfbf568105b1f4b90e0d61b9facd20b13caa25b112668c1aedd608c5b24088d40b1bbae482a73c232f304e474aef6d5",
+    "lastLoginAt": "2026-07-01T01:23:36.523Z",
+    "createdAt": "2026-06-30T02:33:57.770Z",
+    "updatedAt": null
+  },
+  {
+    "id": "56aaef6b-f5b6-4771-8f65-33c1fb7874f5",
+    "name": "user2",
+    "email": "user2@gamil.com",
+    "phone": "",
+    "role": "customer",
+    "status": "active",
+    "reviewStatus": "approved",
+    "password": "user123",
+    "salt": "67667a1a5d676c008313c33954329884",
+    "passwordHash": "daade4a8ba9aa0b97c58e2ef04bb6a1b974ddac62a763433506cd6a1539416477bf96b73851fe9536fa2703242da5687de5dfa9a75df1e6c235d4d5f5a81fc70",
+    "lastLoginAt": null,
+    "createdAt": "2026-06-30T04:28:14.787Z",
+    "updatedAt": null
+  }
+]

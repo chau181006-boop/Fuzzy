@@ -1,0 +1,10 @@
+[
+  {
+    "id": "cat-furniture",
+    "name": "Furniture",
+    "slug": "furniture",
+    "description": "Furniture products for the Fuzzy store.",
+    "status": "active",
+    "createdAt": "2026-06-29T00:00:00.000Z"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "b5302913-b419-4f69-b28b-afa0b49f26dd",
+    "type": "USER_LOGIN",
+    "status": "pending",
+    "userId": "3da8a22b-53a1-451e-94d2-4e05ff6543e2",
+    "snapshot": {
+      "user": {
+        "id": "3da8a22b-53a1-451e-94d2-4e05ff6543e2",
+        "name": "user",
+        "email": "user@gmail.com",
+        "phone": "",
+        "role": "customer",
+        "status": "active",
+        "reviewStatus": "approved",
+        "lastLoginAt": "2026-07-01T01:23:36.523Z",
+        "createdAt": "2026-06-30T02:33:57.770Z",
+        "updatedAt": null
+      },
+      "loginAt": "2026-07-01T01:23:36.523Z"
+    },
+    "adminNote": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-07-01T01:23:36.524Z"
+  },
+  {
+    "id": "c5cb4ba2-f37f-4e0c-a5c0-283842a902d6",
+    "type": "USER_REGISTERED",
+    "status": "approved",
+    "userId": "56aaef6b-f5b6-4771-8f65-33c1fb7874f5",
+    "snapshot": {
+      "id": "56aaef6b-f5b6-4771-8f65-33c1fb7874f5",
+      "name": "user2",
+      "email": "user2@gamil.com",
+      "phone": "",
+      "role": "customer",
+      "status": "pending",
+      "reviewStatus": "pending",
+      "lastLoginAt": null,
+      "createdAt": "2026-06-30T04:28:14.787Z",
+      "updatedAt": null
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-06-30T04:29:04.698Z",
+    "createdAt": "2026-06-30T04:28:14.788Z"
+  },
+  {
+    "id": "e8253ee1-1f50-46f2-bf99-c197db6f0ca5",
+    "type": "USER_REGISTERED",
+    "status": "approved",
+    "userId": "3da8a22b-53a1-451e-94d2-4e05ff6543e2",
+    "snapshot": {
+      "id": "3da8a22b-53a1-451e-94d2-4e05ff6543e2",
+      "name": "user",
+      "email": "user@gmail.com",
+      "phone": "",
+      "role": "customer",
+      "status": "pending",
+      "reviewStatus": "pending",
+      "lastLoginAt": null,
+      "createdAt": "2026-06-30T02:33:57.770Z",
+      "updatedAt": null
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-06-30T04:08:28.324Z",
+    "createdAt": "2026-06-30T02:33:57.771Z"
+  },
+  {
+    "id": "0e1eebe7-2f61-4abc-9299-48589892dab5",
+    "type": "USER_LOGIN",
+    "status": "approved",
+    "userId": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+    "snapshot": {
+      "user": {
+        "id": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+        "name": "cuong",
+        "email": "cuong@gmail.com",
+        "phone": "",
+        "role": "customer",
+        "status": "pending",
+        "reviewStatus": "pending",
+        "lastLoginAt": "2026-06-29T04:13:35.410Z",
+        "createdAt": "2026-06-29T03:43:06.853Z",
+        "updatedAt": null
+      },
+      "loginAt": "2026-06-29T04:13:35.410Z"
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-06-30T04:19:45.497Z",
+    "createdAt": "2026-06-29T04:13:35.411Z"
+  },
+  {
+    "id": "1963f483-3c10-42ac-a3ca-0926dd1d3a25",
+    "type": "USER_LOGIN",
+    "status": "approved",
+    "userId": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+    "snapshot": {
+      "user": {
+        "id": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+        "name": "cuong",
+        "email": "cuong@gmail.com",
+        "phone": "",
+        "role": "customer",
+        "status": "pending",
+        "reviewStatus": "pending",
+        "lastLoginAt": "2026-06-29T04:06:54.501Z",
+        "createdAt": "2026-06-29T03:43:06.853Z",
+        "updatedAt": null
+      },
+      "loginAt": "2026-06-29T04:06:54.501Z"
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-06-30T04:08:25.947Z",
+    "createdAt": "2026-06-29T04:06:54.503Z"
+  },
+  {
+    "id": "967782c5-81d7-4dd9-8a45-7ea91194d07c",
+    "type": "USER_LOGIN",
+    "status": "approved",
+    "userId": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+    "snapshot": {
+      "user": {
+        "id": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+        "name": "cuong",
+        "email": "cuong@gmail.com",
+        "phone": "",
+        "role": "customer",
+        "status": "pending",
+        "reviewStatus": "pending",
+        "lastLoginAt": "2026-06-29T04:00:33.805Z",
+        "createdAt": "2026-06-29T03:43:06.853Z",
+        "updatedAt": null
+      },
+      "loginAt": "2026-06-29T04:00:33.805Z"
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-06-30T04:08:24.299Z",
+    "createdAt": "2026-06-29T04:00:33.807Z"
+  },
+  {
+    "id": "cfd88cea-e3a1-4483-856f-4962030f02d4",
+    "type": "USER_LOGIN",
+    "status": "approved",
+    "userId": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+    "snapshot": {
+      "user": {
+        "id": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+        "name": "cuong",
+        "email": "cuong@gmail.com",
+        "phone": "",
+        "role": "customer",
+        "status": "pending",
+        "reviewStatus": "pending",
+        "lastLoginAt": "2026-06-29T03:53:41.088Z",
+        "createdAt": "2026-06-29T03:43:06.853Z",
+        "updatedAt": null
+      },
+      "loginAt": "2026-06-29T03:53:41.088Z"
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-06-30T04:08:23.067Z",
+    "createdAt": "2026-06-29T03:53:41.089Z"
+  },
+  {
+    "id": "c00d27c5-4dbc-4aec-b3b0-993391ac22de",
+    "type": "USER_LOGIN",
+    "status": "approved",
+    "userId": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+    "snapshot": {
+      "user": {
+        "id": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+        "name": "cuong",
+        "email": "cuong@gmail.com",
+        "phone": "",
+        "role": "customer",
+        "status": "pending",
+        "reviewStatus": "pending",
+        "lastLoginAt": "2026-06-29T03:52:51.100Z",
+        "createdAt": "2026-06-29T03:43:06.853Z",
+        "updatedAt": null
+      },
+      "loginAt": "2026-06-29T03:52:51.100Z"
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-07-01T01:28:26.557Z",
+    "createdAt": "2026-06-29T03:52:51.101Z"
+  },
+  {
+    "id": "review-cuong-registration",
+    "type": "USER_REGISTERED",
+    "status": "approved",
+    "userId": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+    "snapshot": {
+      "id": "76a83387-dabe-4473-8e5d-7fbb11801e29",
+      "name": "cuong",
+      "email": "cuong@gmail.com",
+      "phone": "",
+      "role": "customer",
+      "status": "pending",
+      "reviewStatus": "pending",
+      "lastLoginAt": null,
+      "createdAt": "2026-06-29T03:43:06.853Z",
+      "updatedAt": null
+    },
+    "adminNote": "Approved by admin",
+    "reviewedBy": "901f0368-3347-4094-89f9-2b9651bc8be3",
+    "reviewedAt": "2026-07-01T01:28:28.798Z",
+    "createdAt": "2026-06-29T03:43:06.853Z"
+  }
+]

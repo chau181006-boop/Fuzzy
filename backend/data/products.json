@@ -1,0 +1,503 @@
+[
+  {
+    "id": 18,
+    "slug": "luoc",
+    "name": "lược",
+    "category": "Furniture",
+    "subtitle": "",
+    "price": 0,
+    "oldPrice": 0,
+    "rating": 4.5,
+    "image": "/assets/images/product/1.png",
+    "images": [
+      "/assets/images/product/1.png"
+    ],
+    "description": "",
+    "colors": [
+      "#122636"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "stock": 10,
+    "status": "hidden",
+    "createdAt": "2026-06-30T04:38:11.560Z",
+    "updatedAt": "2026-07-01T01:27:24.262Z"
+  },
+  {
+    "id": 1,
+    "slug": "buddy-chair",
+    "name": "Buddy Chair",
+    "category": "Furniture",
+    "subtitle": "Modern saddle arms",
+    "price": 14,
+    "oldPrice": 20,
+    "rating": 4.5,
+    "image": "/assets/images/product/1.png",
+    "description": "Buddy Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/1.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 2,
+    "slug": "wingback-chair",
+    "name": "Wingback Chair",
+    "category": "Furniture",
+    "subtitle": "Modern saddle arms",
+    "price": 14,
+    "oldPrice": 20,
+    "rating": 4.5,
+    "image": "/assets/images/product/2.png",
+    "description": "Wingback Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/2.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 3,
+    "slug": "mid-century-sofa",
+    "name": "Mid Century Sofa",
+    "category": "Furniture",
+    "subtitle": "Modern arms Sofa",
+    "price": 999,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/4.png",
+    "description": "Mid Century Sofa from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/4.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 4,
+    "slug": "beige-chair",
+    "name": "Beige Chair",
+    "category": "Furniture",
+    "subtitle": "Modern arms chair",
+    "price": 37,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/5.png",
+    "description": "Beige Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/5.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 5,
+    "slug": "table-lamp",
+    "name": "Table Lamp",
+    "category": "Furniture",
+    "subtitle": "Bedroom Study Table Lamp",
+    "price": 37,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/6.png",
+    "description": "Table Lamp from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/6.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 6,
+    "slug": "side-table",
+    "name": "Side Table",
+    "category": "Furniture",
+    "subtitle": "Solid wood console table",
+    "price": 37,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/7.png",
+    "description": "Side Table from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/7.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 7,
+    "slug": "lounge-chair",
+    "name": "Lounge Chair",
+    "category": "Furniture",
+    "subtitle": "Modern arms chair",
+    "price": 37,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/8.png",
+    "description": "Lounge Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/8.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 8,
+    "slug": "swing-chair",
+    "name": "Swing Chair",
+    "category": "Furniture",
+    "subtitle": "Modern steel swing chair",
+    "price": 37,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/9.png",
+    "description": "Swing Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/9.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 9,
+    "slug": "bubble-swing-chair",
+    "name": "Bubble Swing Chair",
+    "category": "Furniture",
+    "subtitle": "Modern Swing Chair",
+    "price": 120,
+    "oldPrice": 0,
+    "rating": 4.5,
+    "image": "/assets/images/product/10.png",
+    "description": "Bubble Swing Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/10.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "hidden",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": "2026-07-01T01:27:18.818Z"
+  },
+  {
+    "id": 10,
+    "slug": "double-bed-sheet",
+    "name": "Double Bed Sheet",
+    "category": "Furniture",
+    "subtitle": "Modern double bed sheet",
+    "price": 120,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/12.png",
+    "description": "Double Bed Sheet from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/12.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 11,
+    "slug": "hanging-light",
+    "name": "Hanging Light",
+    "category": "Furniture",
+    "subtitle": "Metal hanging light",
+    "price": 120,
+    "oldPrice": null,
+    "rating": 4.5,
+    "image": "/assets/images/product/13.png",
+    "description": "Hanging Light from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/13.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 12,
+    "slug": "winston-chair",
+    "name": "Winston Chair",
+    "category": "Furniture",
+    "subtitle": "Modern saddle arms",
+    "price": 20,
+    "oldPrice": 22,
+    "rating": 4.5,
+    "image": "/assets/images/product/14.png",
+    "description": "Winston Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/14.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 13,
+    "slug": "dining-chair",
+    "name": "Dining Chair",
+    "category": "Furniture",
+    "subtitle": "Modern saddle arms",
+    "price": 12,
+    "oldPrice": 15,
+    "rating": 4.5,
+    "image": "/assets/images/product/16.png",
+    "description": "Dining Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/16.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 14,
+    "slug": "harbour-chair",
+    "name": "Harbour Chair",
+    "category": "Furniture",
+    "subtitle": "Modern saddle arms",
+    "price": 17,
+    "oldPrice": 23,
+    "rating": 4.5,
+    "image": "/assets/images/product/17.png",
+    "description": "Harbour Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/17.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 15,
+    "slug": "shiny-wooden-chair",
+    "name": "Shiny wooden Chair",
+    "category": "Furniture",
+    "subtitle": "Qty:1",
+    "price": 130,
+    "oldPrice": 160,
+    "rating": 4.5,
+    "image": "/assets/images/product/18.png",
+    "description": "Shiny wooden Chair from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/18.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 16,
+    "slug": "bedroom-lamp",
+    "name": "Bedroom Lamp",
+    "category": "Furniture",
+    "subtitle": "Qty:1",
+    "price": 30,
+    "oldPrice": 60,
+    "rating": 4.5,
+    "image": "/assets/images/product/19.png",
+    "description": "Bedroom Lamp from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/19.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  },
+  {
+    "id": 17,
+    "slug": "marble-flower-vase",
+    "name": "Marble Flower Vase",
+    "category": "Furniture",
+    "subtitle": "Qty:1",
+    "price": 50,
+    "oldPrice": 80,
+    "rating": 4.5,
+    "image": "/assets/images/product/20.png",
+    "description": "Marble Flower Vase from the Fuzzy furniture mobile shop template.",
+    "images": [
+      "/assets/images/product/20.png"
+    ],
+    "colors": [
+      "#122636",
+      "#9BA3AA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "status": "active",
+    "createdAt": "2026-06-29T04:23:44.013Z",
+    "updatedAt": null
+  }
+]
